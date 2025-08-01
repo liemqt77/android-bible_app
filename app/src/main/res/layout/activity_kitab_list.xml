@@ -1,0 +1,45 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?android:attr/windowBackground">
+
+    <!-- Toolbar / Header -->
+    <TextView
+        android:id="@+id/text_view_kitab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="List Kitab"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:textColor="@android:color/black"/>
+
+    <!-- ListView untuk menampilkan daftar kitab -->
+    <ListView
+        android:id="@+id/list_kitab"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        android:padding="10dp"
+        android:clipToPadding="false"
+        android:scrollbarStyle="insideInset"/>
+
+    <!-- Footer atau Info tambahan jika diperlukan -->
+    <TextView
+        android:id="@+id/footer_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="© 2024 Alkitab App"
+        android:textSize="12sp"
+        android:layout_gravity="center_horizontal"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="10dp"/>
+</LinearLayout>

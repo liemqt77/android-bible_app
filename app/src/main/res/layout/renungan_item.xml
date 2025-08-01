@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:elevation="4dp"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:radius="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- TextView untuk Thema -->
+        <TextView
+            android:id="@+id/themaTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thema"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@color/ColorPrimaryDark"
+            android:paddingBottom="4dp" />
+
+        <!-- TextView untuk Topik -->
+        <TextView
+            android:id="@+id/topikTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Topik"
+            android:textSize="16sp"
+            android:textColor="@color/primary"
+            android:paddingBottom="4dp" />
+
+        <!-- Garis pemisah -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- TextView untuk Ayat -->
+        <TextView
+            android:id="@+id/ayatTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ayat"
+            android:textSize="14sp"
+            android:textColor="@android:color/black"
+            android:paddingTop="4dp" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

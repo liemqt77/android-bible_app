@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.apkrenunganhidup">
+
+    <!-- Izin untuk menampilkan notifikasi -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Izin untuk mengatur alarm tepat waktu (API level 31+) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- Izin untuk akses internet (diperlukan untuk membuka link di browser) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Apkrenunganhidup"
+        tools:targetApi="31">
+
+        <!-- Main Activity sebagai entry point aplikasi -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Aktivitas Renungan -->
+        <activity
+            android:name=".RenunganActivity"
+            android:exported="false" />
+
+        <!-- Aktivitas untuk menampilkan Ayat -->
+        <activity
+            android:name=".AlkitabActivity"
+            android:exported="false" />
+
+        <!-- Aktivitas Topik Renungan -->
+        <activity
+            android:name=".TopicActivity"
+            android:exported="false" />
+
+        <!-- Aktivitas tambahan terkait Alkitab -->
+        <activity
+            android:name=".AyatListActivity"
+            android:exported="false" />
+
+        <!-- Aktivitas untuk pengingat/Alarm -->
+        <activity
+            android:name=".AlarmActivity"
+            android:exported="true" />
+
+        <!-- Receiver untuk notifikasi -->
+        <receiver
+            android:name=".NotificationReceiver"
+            android:exported="false" />
+
+        <!-- Aktivitas tambahan -->
+        <activity
+            android:name=".KitabListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetailActivity"
+            android:exported="true" />
+
+        <activity
+            android:name=".PerjanjianActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PasalListActivity"
+            android:exported="false" />
+
+        <!-- Aktivitas untuk menambah tema baru -->
+        <activity
+            android:name=".AddThemeActivity"
+            android:exported="true" />
+
+        <!-- Aktivitas About -->
+        <activity
+            android:name=".AboutActivity"
+            android:exported="true" />
+
+    </application>
+
+</manifest>

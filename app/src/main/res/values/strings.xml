@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">apkrenunganhidup</string>
+
+    <string-array name="list_itempl">
+        <item>Kejadian</item>
+        <item>Keluaran</item>
+        <item>Imamat</item>
+        <item>Bilangan</item>
+        <item>Ulangan</item>
+        <item>Yosua</item>
+        <item>Hakim-hakim</item>
+        <item>Rut</item>
+        <item>1 Samuel</item>
+        <item>2 Samuel</item>
+        <item>1 Raja-raja</item>
+        <item>2 Raja-raja</item>
+        <item>1 Tawarikh</item>
+        <item>2 Tawarikh</item>
+        <item>Ezra</item>
+        <item>Nehemia</item>
+        <item>Ester</item>
+        <item>Ayub</item>
+        <item>Mazmur</item>
+        <item>Amsal</item>
+        <item>Pengkhotbah</item>
+        <item>Kidung Agung</item>
+        <item>Yesaya</item>
+        <item>Yeremia</item>
+        <item>Ratapan</item>
+        <item>Yehezkiel</item>
+        <item>Daniel</item>
+        <item>Hosea</item>
+        <item>Yoel</item>
+        <item>Amos</item>
+        <item>Obaja</item>
+        <item>Yunus</item>
+        <item>Mikha</item>
+        <item>Nahum</item>
+        <item>Habakuk</item>
+        <item>Zefanya</item>
+        <item>Hagai</item>
+        <item>Zakharia</item>
+        <item>Maleakhi</item>
+    </string-array>
+
+    <string-array name="renungan_options">
+        <item>Sikap</item>
+        <item>Iman</item>
+        <item>Klinis</item>
+        <item>Sosial</item>
+        <item>Pengetahuan</item>
+        <item>Ujian Hidup</item>
+        <item>Motivasi</item>
+        <item>Keuangan</item>
+        <item>Hubungan</item>
+    </string-array>
+
+</resources>
